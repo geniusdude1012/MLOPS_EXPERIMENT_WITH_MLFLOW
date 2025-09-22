@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/112125954963159250/26249ab5358f4477a8cbae203e728ef3/artifacts
+end_time: 1758523896897
+entry_point_name: ''
+experiment_id: '112125954963159250'
+lifecycle_stage: active
+run_id: 26249ab5358f4477a8cbae203e728ef3
+run_name: invincible-goose-148
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758523888067
+status: 3
+tags: []
+user_id: shres

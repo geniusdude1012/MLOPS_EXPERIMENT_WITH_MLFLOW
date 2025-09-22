@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/1c7e5b328ef7482fb55d3abf425dbde1/artifacts
+end_time: 1758522092710
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 1c7e5b328ef7482fb55d3abf425dbde1
+run_name: resilient-hound-27
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758522083988
+status: 3
+tags: []
+user_id: shres

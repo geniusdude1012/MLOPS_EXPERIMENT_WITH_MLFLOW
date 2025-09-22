@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/722d8001ee00462cb75b565577c08a33/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 722d8001ee00462cb75b565577c08a33
+run_name: suave-wolf-276
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758512073776
+status: 1
+tags: []
+user_id: shres

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/557b7bb112914162bca5ab8c41f626ef/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 557b7bb112914162bca5ab8c41f626ef
+run_name: whimsical-midge-101
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758512314261
+status: 1
+tags: []
+user_id: shres

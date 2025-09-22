@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/8b95485f3bd444f88ef2799345ef5bea/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8b95485f3bd444f88ef2799345ef5bea
+run_name: capable-stork-881
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758442798282
+status: 1
+tags: []
+user_id: shres

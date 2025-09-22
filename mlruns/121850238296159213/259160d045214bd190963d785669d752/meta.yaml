@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/259160d045214bd190963d785669d752/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 259160d045214bd190963d785669d752
+run_name: peaceful-loon-9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758391784856
+status: 1
+tags: []
+user_id: shres

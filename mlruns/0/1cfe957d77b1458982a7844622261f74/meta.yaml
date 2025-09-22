@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/1cfe957d77b1458982a7844622261f74/artifacts
+end_time: 1758441353324
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1cfe957d77b1458982a7844622261f74
+run_name: inquisitive-cod-791
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758441353166
+status: 3
+tags: []
+user_id: shres

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/31de37b373e5404e9223f0c12e4332de/artifacts
+end_time: 1758522245454
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 31de37b373e5404e9223f0c12e4332de
+run_name: delicate-asp-519
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758522236865
+status: 3
+tags: []
+user_id: shres

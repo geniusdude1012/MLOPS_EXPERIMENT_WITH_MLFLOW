@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/852ce48a29394da2bc782ff5dfa097bf/artifacts
+end_time: 1758521997879
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 852ce48a29394da2bc782ff5dfa097bf
+run_name: languid-gull-423
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758521976742
+status: 3
+tags: []
+user_id: shres

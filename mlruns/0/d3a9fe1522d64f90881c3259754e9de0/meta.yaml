@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d3a9fe1522d64f90881c3259754e9de0/artifacts
+end_time: 1758441686904
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d3a9fe1522d64f90881c3259754e9de0
+run_name: chill-frog-26
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758441686790
+status: 3
+tags: []
+user_id: shres

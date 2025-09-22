@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/ab906ccb09b04699a5a1afaa41f9f596/artifacts
+end_time: 1758522951547
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: ab906ccb09b04699a5a1afaa41f9f596
+run_name: upset-mule-205
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758522941813
+status: 3
+tags: []
+user_id: shres

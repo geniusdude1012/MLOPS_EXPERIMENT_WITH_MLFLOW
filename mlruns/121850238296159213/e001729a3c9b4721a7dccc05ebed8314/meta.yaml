@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/e001729a3c9b4721a7dccc05ebed8314/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: e001729a3c9b4721a7dccc05ebed8314
+run_name: victorious-hound-116
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758443054282
+status: 1
+tags: []
+user_id: shres

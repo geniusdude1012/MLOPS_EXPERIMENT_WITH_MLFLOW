@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/d3967d1ba2cc415cbbb22d9e122fc8b8/artifacts
+end_time: 1758523093706
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: d3967d1ba2cc415cbbb22d9e122fc8b8
+run_name: efficient-shrew-896
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758523084756
+status: 3
+tags: []
+user_id: shres

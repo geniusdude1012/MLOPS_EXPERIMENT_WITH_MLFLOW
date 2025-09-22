@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/c0daa0ebe929478cade3702e0b8d677f/artifacts
+end_time: 1758523353147
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: c0daa0ebe929478cade3702e0b8d677f
+run_name: gaudy-boar-890
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758523343610
+status: 3
+tags: []
+user_id: shres

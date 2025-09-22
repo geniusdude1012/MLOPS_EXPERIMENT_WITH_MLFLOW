@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/34b5f735eab84ec5b1a4aba1eacc942e/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 34b5f735eab84ec5b1a4aba1eacc942e
+run_name: puzzled-duck-166
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758442950908
+status: 1
+tags: []
+user_id: shres

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/f5c1a2950f644a79bab831229fb4c6c2/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: f5c1a2950f644a79bab831229fb4c6c2
+run_name: inquisitive-lynx-295
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758442910305
+status: 1
+tags: []
+user_id: shres

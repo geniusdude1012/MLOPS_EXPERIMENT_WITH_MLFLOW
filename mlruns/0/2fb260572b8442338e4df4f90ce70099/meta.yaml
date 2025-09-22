@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/2fb260572b8442338e4df4f90ce70099/artifacts
+deleted_time: 1758442845360
+end_time: 1758442504197
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 2fb260572b8442338e4df4f90ce70099
+run_name: capable-gull-325
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758442502729
+status: 4
+tags: []
+user_id: shres

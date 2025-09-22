@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/2139c07f026e4042a53b9230e59667cf/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 2139c07f026e4042a53b9230e59667cf
+run_name: colorful-wren-495
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758512388740
+status: 1
+tags: []
+user_id: shres

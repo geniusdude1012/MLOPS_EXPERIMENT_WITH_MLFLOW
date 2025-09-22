@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/121850238296159213/3f595dde78da4153bfda45e5abe03faf/artifacts
+end_time: 1758512464528
+entry_point_name: ''
+experiment_id: '121850238296159213'
+lifecycle_stage: active
+run_id: 3f595dde78da4153bfda45e5abe03faf
+run_name: secretive-bass-81
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758512463496
+status: 3
+tags: []
+user_id: shres

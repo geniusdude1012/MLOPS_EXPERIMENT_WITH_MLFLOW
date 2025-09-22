@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/112125954963159250/models/m-a2bbf6ed9add476c9dc092383079c597/artifacts
+creation_timestamp: 1758523888188
+experiment_id: '112125954963159250'
+last_updated_timestamp: 1758523896672
+model_id: m-a2bbf6ed9add476c9dc092383079c597
+model_type: ''
+name: Iris-RF
+source_run_id: 26249ab5358f4477a8cbae203e728ef3
+status: 2
+status_message: null
