@@ -1,3 +1,0 @@
-dagshub.init(repo_owner='shresthasoujan', repo_name='MLOPS_EXPERIMENT_WITH_MLFLOW', mlflow=True)
-
-mlflow.set_tracking_uri("https://dagshub.com/shresthasoujan/MLOPS_EXPERIMENT_WITH_MLFLOW.mlflow/")
